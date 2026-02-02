@@ -1,0 +1,36 @@
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# --- Large Datasets (External ABIDE Data) ---
+# Do not track raw neuroimaging data (GBs of data)
+ABIDE_data/
+brain_images_dataset/
+nilearn_cache/
+
+# --- Preprocessed & Local Data ---
+processed_data/
+pytorch_data/
+validation_data_200x200/
+demo_samples/
+
+# --- Model Checkpoints (Heavy Binary Files) ---
+# Keep your best/final models manually, but ignore experimental ones
+*.pth
+# Exceptions: If you want to track specific final models, uncomment them below:
+# !best_model_proper.pth
+
+# --- System & IDE ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Output Figures & Logs ---
+*.log
+# If you want to keep final figures in the repo, comment the line below:
+Fig*_*.png
