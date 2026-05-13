@@ -257,6 +257,25 @@ def train_model(data_path='pytorch_data/data_fisher_z.pt', epochs=50):
     print(f"Actual Control   {cm[0,0]:3d}     {cm[0,1]:3d}")
     print(f"       Autism    {cm[1,0]:3d}     {cm[1,1]:3d}")
     
+    # Save confusion matrix + ROC (for reports / thesis)
+    try:
+        import os
+        os.makedirs("artifacts", exist_ok=True)
+        from evaluation_plots import save_confusion_and_roc
+
+        save_confusion_and_roc(
+            np.asarray(all_labels),
+            np.asarray(all_probs),
+            np.asarray(all_preds).astype(np.int64),
+            "artifacts",
+            prefix="cnn_val",
+        )
+        print("\nSaved evaluation figures:")
+        print("   artifacts/cnn_val_confusion_matrix.png")
+        print("   artifacts/cnn_val_roc_curve.png")
+    except Exception as e:
+        print(f"\nNote: could not save evaluation plots: {e}")
+    
     # Interpretation
     print("\n" + "="*60)
     print("INTERPRETATION")

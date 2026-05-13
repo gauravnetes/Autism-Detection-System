@@ -1,0 +1,50 @@
+{
+  "aggregated": {
+    "deletion_prob_drop_mean": 0.26833420991897583,
+    "deletion_prob_drop_std": 0.0,
+    "insertion_prob_gain_mean": 0.26833420991897583,
+    "insertion_prob_gain_std": 0.0,
+    "auc_prob_vs_fraction_deletion_mean": 0.9105700831860304,
+    "auc_prob_vs_fraction_deletion_std": 0.0,
+    "auc_prob_vs_fraction_insertion_mean": 0.9932905241847038,
+    "auc_prob_vs_fraction_insertion_std": 0.0,
+    "p_baseline_mean": 1.0,
+    "p_baseline_std": 0.0,
+    "abs_delta_prob_mask_top_mean": 0.0,
+    "abs_delta_prob_mask_top_std": 0.0,
+    "abs_delta_prob_mask_bottom_mean": 0.0,
+    "abs_delta_prob_mask_bottom_std": 0.0,
+    "abs_delta_prob_mask_random_mean": 0.0,
+    "abs_delta_prob_mask_random_std": 0.0,
+    "faithfulness_margin_mean": 0.0,
+    "faithfulness_margin_std": 0.0,
+    "spearman_integrated_gradients_vs_saliency_abs_mean": 0.0,
+    "spearman_integrated_gradients_vs_saliency_abs_std": 0.0,
+    "spearman_integrated_gradients_vs_gradcam_mean": -0.01740554903936175,
+    "spearman_integrated_gradients_vs_gradcam_std": 0.0,
+    "spearman_saliency_abs_vs_gradcam_mean": 0.0,
+    "spearman_saliency_abs_vs_gradcam_std": 0.0,
+    "stability_spearman_mean_mean": 0.5481651461193016,
+    "stability_spearman_mean_std": 0.0,
+    "stability_spearman_std_mean": 0.04598806626067805,
+    "stability_spearman_std_std": 0.0
+  },
+  "per_sample": [
+    {
+      "deletion_prob_drop": 0.26833420991897583,
+      "insertion_prob_gain": 0.26833420991897583,
+      "auc_prob_vs_fraction_deletion": 0.9105700831860304,
+      "auc_prob_vs_fraction_insertion": 0.9932905241847038,
+      "p_baseline": 1.0,
+      "abs_delta_prob_mask_top": 0.0,
+      "abs_delta_prob_mask_bottom": 0.0,
+      "abs_delta_prob_mask_random": 0.0,
+      "faithfulness_margin": 0.0,
+      "spearman_integrated_gradients_vs_saliency_abs": 0.0,
+      "spearman_integrated_gradients_vs_gradcam": -0.01740554903936175,
+      "spearman_saliency_abs_vs_gradcam": 0.0,
+      "stability_spearman_mean": 0.5481651461193016,
+      "stability_spearman_std": 0.04598806626067805
+    }
+  ]
+}
